@@ -1,0 +1,133 @@
+class AppIcons {
+  AppIcons._();
+
+  static const double size10 = 10;
+  static const double size12 = 12;
+  static const double size14 = 14;
+  static const double size16 = 16;
+  static const double size18 = 18;
+  static const double size20 = 20;
+  static const double size24 = 24;
+
+  static const double strokeDefault = 2.0;
+  static const double strokeTabActive = 2.5;
+
+  static const Map<String, String> reactNameToAsset = {
+    'Accessibility': 'assets/icons/lucide/accessibility.svg',
+    'Activity': 'assets/icons/lucide/activity.svg',
+    'AlertCircle': 'assets/icons/lucide/alert-circle.svg',
+    'AlertTriangle': 'assets/icons/lucide/alert-triangle.svg',
+    'ArrowDownRight': 'assets/icons/lucide/arrow-down-right.svg',
+    'ArrowLeft': 'assets/icons/lucide/arrow-left.svg',
+    'ArrowRight': 'assets/icons/lucide/arrow-right.svg',
+    'ArrowUpRight': 'assets/icons/lucide/arrow-up-right.svg',
+    'Award': 'assets/icons/lucide/award.svg',
+    'BarChart3': 'assets/icons/lucide/bar-chart-3.svg',
+    'Bell': 'assets/icons/lucide/bell.svg',
+    'BookOpen': 'assets/icons/lucide/book-open.svg',
+    'Brain': 'assets/icons/lucide/brain.svg',
+    'Building2': 'assets/icons/lucide/building-2.svg',
+    'Calendar': 'assets/icons/lucide/calendar.svg',
+    'CalendarDays': 'assets/icons/lucide/calendar-days.svg',
+    'Check': 'assets/icons/lucide/check.svg',
+    'CheckCircle2': 'assets/icons/lucide/check-circle-2.svg',
+    'CheckIcon': 'assets/icons/lucide/check.svg',
+    'ChevronDown': 'assets/icons/lucide/chevron-down.svg',
+    'ChevronDownIcon': 'assets/icons/lucide/chevron-down.svg',
+    'ChevronLeft': 'assets/icons/lucide/chevron-left.svg',
+    'ChevronLeftIcon': 'assets/icons/lucide/chevron-left.svg',
+    'ChevronRight': 'assets/icons/lucide/chevron-right.svg',
+    'ChevronRightIcon': 'assets/icons/lucide/chevron-right.svg',
+    'ChevronUp': 'assets/icons/lucide/chevron-up.svg',
+    'ChevronUpIcon': 'assets/icons/lucide/chevron-up.svg',
+    'CircleIcon': 'assets/icons/lucide/circle.svg',
+    'ClipboardCheck': 'assets/icons/lucide/clipboard-check.svg',
+    'ClipboardList': 'assets/icons/lucide/clipboard-list.svg',
+    'Clock': 'assets/icons/lucide/clock.svg',
+    'CloudSun': 'assets/icons/lucide/cloud-sun.svg',
+    'Code2': 'assets/icons/lucide/code-2.svg',
+    'Copy': 'assets/icons/lucide/copy.svg',
+    'Cpu': 'assets/icons/lucide/cpu.svg',
+    'CreditCard': 'assets/icons/lucide/credit-card.svg',
+    'Database': 'assets/icons/lucide/database.svg',
+    'Download': 'assets/icons/lucide/download.svg',
+    'Dumbbell': 'assets/icons/lucide/dumbbell.svg',
+    'ExternalLink': 'assets/icons/lucide/external-link.svg',
+    'Eye': 'assets/icons/lucide/eye.svg',
+    'EyeOff': 'assets/icons/lucide/eye-off.svg',
+    'FileText': 'assets/icons/lucide/file-text.svg',
+    'Filter': 'assets/icons/lucide/filter.svg',
+    'Footprints': 'assets/icons/lucide/footprints.svg',
+    'Gamepad2': 'assets/icons/lucide/gamepad-2.svg',
+    'GitBranch': 'assets/icons/lucide/git-branch.svg',
+    'GripVerticalIcon': 'assets/icons/lucide/grip-vertical.svg',
+    'Heart': 'assets/icons/lucide/heart.svg',
+    'HelpCircle': 'assets/icons/lucide/help-circle.svg',
+    'Home': 'assets/icons/lucide/home.svg',
+    'Info': 'assets/icons/lucide/info.svg',
+    'Keyboard': 'assets/icons/lucide/keyboard.svg',
+    'Layers': 'assets/icons/lucide/layers.svg',
+    'Leaf': 'assets/icons/lucide/leaf.svg',
+    'Lightbulb': 'assets/icons/lucide/lightbulb.svg',
+    'Loader2': 'assets/icons/lucide/loader-2.svg',
+    'Lock': 'assets/icons/lucide/lock.svg',
+    'MapPin': 'assets/icons/lucide/map-pin.svg',
+    'MessageCircle': 'assets/icons/lucide/message-circle.svg',
+    'MessageSquare': 'assets/icons/lucide/message-square.svg',
+    'Minus': 'assets/icons/lucide/minus.svg',
+    'MinusIcon': 'assets/icons/lucide/minus.svg',
+    'Monitor': 'assets/icons/lucide/monitor.svg',
+    'Moon': 'assets/icons/lucide/moon.svg',
+    'MoonStar': 'assets/icons/lucide/moon-star.svg',
+    'MoreHorizontal': 'assets/icons/lucide/more-horizontal.svg',
+    'MoreHorizontalIcon': 'assets/icons/lucide/more-horizontal.svg',
+    'PanelLeftIcon': 'assets/icons/lucide/panel-left.svg',
+    'Pause': 'assets/icons/lucide/pause.svg',
+    'Pencil': 'assets/icons/lucide/pencil.svg',
+    'Phone': 'assets/icons/lucide/phone.svg',
+    'Pill': 'assets/icons/lucide/pill.svg',
+    'Play': 'assets/icons/lucide/play.svg',
+    'Plus': 'assets/icons/lucide/plus.svg',
+    'Puzzle': 'assets/icons/lucide/puzzle.svg',
+    'QrCode': 'assets/icons/lucide/qr-code.svg',
+    'RefreshCw': 'assets/icons/lucide/refresh-cw.svg',
+    'Search': 'assets/icons/lucide/search.svg',
+    'SearchIcon': 'assets/icons/lucide/search.svg',
+    'Settings': 'assets/icons/lucide/settings.svg',
+    'Settings2': 'assets/icons/lucide/settings-2.svg',
+    'Share2': 'assets/icons/lucide/share-2.svg',
+    'Shield': 'assets/icons/lucide/shield.svg',
+    'ShieldOff': 'assets/icons/lucide/shield-off.svg',
+    'ShoppingCart': 'assets/icons/lucide/shopping-cart.svg',
+    'Sparkles': 'assets/icons/lucide/sparkles.svg',
+    'Square': 'assets/icons/lucide/square.svg',
+    'Star': 'assets/icons/lucide/star.svg',
+    'Stethoscope': 'assets/icons/lucide/stethoscope.svg',
+    'Sun': 'assets/icons/lucide/sun.svg',
+    'Tag': 'assets/icons/lucide/tag.svg',
+    'Target': 'assets/icons/lucide/target.svg',
+    'TreePine': 'assets/icons/lucide/tree-pine.svg',
+    'TrendingDown': 'assets/icons/lucide/trending-down.svg',
+    'TrendingUp': 'assets/icons/lucide/trending-up.svg',
+    'User': 'assets/icons/lucide/user.svg',
+    'Users': 'assets/icons/lucide/users.svg',
+    'Utensils': 'assets/icons/lucide/utensils.svg',
+    'VideoOff': 'assets/icons/lucide/video-off.svg',
+    'Watch': 'assets/icons/lucide/watch.svg',
+    'Wifi': 'assets/icons/lucide/wifi.svg',
+    'WifiOff': 'assets/icons/lucide/wifi-off.svg',
+    'Wind': 'assets/icons/lucide/wind.svg',
+    'X': 'assets/icons/lucide/x.svg',
+    'XIcon': 'assets/icons/lucide/x.svg',
+    'Youtube': 'assets/icons/lucide/youtube.svg',
+    'Zap': 'assets/icons/lucide/zap.svg',
+  };
+
+  static String byReactName(String name) {
+    final asset = reactNameToAsset[name];
+    if (asset == null) {
+      throw ArgumentError('Missing icon asset mapping for: $name');
+    }
+    return asset;
+  }
+}

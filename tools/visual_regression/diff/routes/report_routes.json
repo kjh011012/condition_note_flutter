@@ -1,0 +1,176 @@
+{
+  "viewport": {
+    "width": 430,
+    "height": 932
+  },
+  "waitMs": 1000,
+  "routes": [
+    "/select-role",
+    "/explore",
+    "/explore/bookings",
+    "/village",
+    "/village/schedule",
+    "/guardian",
+    "/guardian/trends",
+    "/guardian/report",
+    "/coord",
+    "/coord/sessions",
+    "/coord/check-report",
+    "/admin",
+    "/admin/programs",
+    "/admin/menu",
+    "/admin/check-review"
+  ],
+  "results": [
+    {
+      "route": "/coord/check-report",
+      "diffPixels": 40714,
+      "width": 430,
+      "height": 932,
+      "ratio": 0.10159197524703065,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/routes/react/__coord__check-report.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/routes/flutter/__coord__check-report.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/routes/__coord__check-report.png"
+    },
+    {
+      "route": "/admin/menu",
+      "diffPixels": 40167,
+      "width": 430,
+      "height": 932,
+      "ratio": 0.10022706856971754,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/routes/react/__admin__menu.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/routes/flutter/__admin__menu.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/routes/__admin__menu.png"
+    },
+    {
+      "route": "/guardian",
+      "diffPixels": 35756,
+      "width": 430,
+      "height": 932,
+      "ratio": 0.08922048108593672,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/routes/react/__guardian.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/routes/flutter/__guardian.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/routes/__guardian.png"
+    },
+    {
+      "route": "/select-role",
+      "diffPixels": 35748,
+      "width": 430,
+      "height": 932,
+      "ratio": 0.08920051901387364,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/routes/react/__select-role.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/routes/flutter/__select-role.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/routes/__select-role.png"
+    },
+    {
+      "route": "/admin/check-review",
+      "diffPixels": 31476,
+      "width": 430,
+      "height": 932,
+      "ratio": 0.07854077253218884,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/routes/react/__admin__check-review.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/routes/flutter/__admin__check-review.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/routes/__admin__check-review.png"
+    },
+    {
+      "route": "/admin/programs",
+      "diffPixels": 27864,
+      "width": 430,
+      "height": 932,
+      "ratio": 0.06952789699570816,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/routes/react/__admin__programs.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/routes/flutter/__admin__programs.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/routes/__admin__programs.png"
+    },
+    {
+      "route": "/explore",
+      "diffPixels": 27314,
+      "width": 430,
+      "height": 932,
+      "ratio": 0.0681555045413714,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/routes/react/__explore.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/routes/flutter/__explore.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/routes/__explore.png"
+    },
+    {
+      "route": "/guardian/report",
+      "diffPixels": 25133,
+      "width": 430,
+      "height": 932,
+      "ratio": 0.06271334464517417,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/routes/react/__guardian__report.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/routes/flutter/__guardian__report.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/routes/__guardian__report.png"
+    },
+    {
+      "route": "/guardian/trends",
+      "diffPixels": 24805,
+      "width": 430,
+      "height": 932,
+      "ratio": 0.06189489969058788,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/routes/react/__guardian__trends.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/routes/flutter/__guardian__trends.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/routes/__guardian__trends.png"
+    },
+    {
+      "route": "/coord/sessions",
+      "diffPixels": 24736,
+      "width": 430,
+      "height": 932,
+      "ratio": 0.06172272681904382,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/routes/react/__coord__sessions.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/routes/flutter/__coord__sessions.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/routes/__coord__sessions.png"
+    },
+    {
+      "route": "/admin",
+      "diffPixels": 23472,
+      "width": 430,
+      "height": 932,
+      "ratio": 0.058568719433077156,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/routes/react/__admin.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/routes/flutter/__admin.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/routes/__admin.png"
+    },
+    {
+      "route": "/coord",
+      "diffPixels": 23129,
+      "width": 430,
+      "height": 932,
+      "ratio": 0.05771284559337259,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/routes/react/__coord.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/routes/flutter/__coord.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/routes/__coord.png"
+    },
+    {
+      "route": "/village",
+      "diffPixels": 22964,
+      "width": 430,
+      "height": 932,
+      "ratio": 0.05730112785707157,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/routes/react/__village.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/routes/flutter/__village.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/routes/__village.png"
+    },
+    {
+      "route": "/explore/bookings",
+      "diffPixels": 22030,
+      "width": 430,
+      "height": 932,
+      "ratio": 0.05497055594370696,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/routes/react/__explore__bookings.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/routes/flutter/__explore__bookings.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/routes/__explore__bookings.png"
+    },
+    {
+      "route": "/village/schedule",
+      "diffPixels": 14068,
+      "width": 430,
+      "height": 932,
+      "ratio": 0.035103303722926436,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/routes/react/__village__schedule.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/routes/flutter/__village__schedule.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/routes/__village__schedule.png"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "threshold": 0,
+  "allPassed": true,
+  "results": [
+    {
+      "id": "CARD_SHOT_1",
+      "state": "normal",
+      "diffPixels": 0,
+      "width": 398,
+      "height": 259,
+      "passed": true,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/react/CARD_SHOT_1__normal.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/flutter/CARD_SHOT_1__normal.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/CARD_SHOT_1__normal.png"
+    },
+    {
+      "id": "CARD_SHOT_1",
+      "state": "hover",
+      "diffPixels": 0,
+      "width": 398,
+      "height": 259,
+      "passed": true,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/react/CARD_SHOT_1__hover.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/flutter/CARD_SHOT_1__hover.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/CARD_SHOT_1__hover.png"
+    },
+    {
+      "id": "CARD_SHOT_1",
+      "state": "active",
+      "diffPixels": 0,
+      "width": 398,
+      "height": 259,
+      "passed": true,
+      "reactPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/baseline/react/CARD_SHOT_1__active.png",
+      "flutterPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/current/flutter/CARD_SHOT_1__active.png",
+      "diffPath": "/Users/jeonghunkim/work/condition_note_flutter/tools/visual_regression/diff/CARD_SHOT_1__active.png"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "CARD_SHOT_1",
+      "state": "disabled",
+      "reason": "React RecommendationCard has no disabled visual state in source implementation."
+    }
+  ]
+}

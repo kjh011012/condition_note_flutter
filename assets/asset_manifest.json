@@ -1,0 +1,602 @@
+{
+  "fonts": [
+    {
+      "file": "assets/fonts/Pretendard-Regular.otf",
+      "source": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/examples/flutter_pretendard/fonts/Pretendard-Regular.otf"
+    },
+    {
+      "file": "assets/fonts/Pretendard-Medium.otf",
+      "source": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/examples/flutter_pretendard/fonts/Pretendard-Medium.otf"
+    },
+    {
+      "file": "assets/fonts/Pretendard-SemiBold.otf",
+      "source": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/examples/flutter_pretendard/fonts/Pretendard-SemiBold.otf"
+    },
+    {
+      "file": "assets/fonts/Pretendard-Bold.otf",
+      "source": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/examples/flutter_pretendard/fonts/Pretendard-Bold.otf"
+    }
+  ],
+  "icons": {
+    "generated": [
+      {
+        "iconName": "Accessibility",
+        "resolvedFrom": "Accessibility",
+        "file": "assets/icons/lucide/accessibility.svg"
+      },
+      {
+        "iconName": "Activity",
+        "resolvedFrom": "Activity",
+        "file": "assets/icons/lucide/activity.svg"
+      },
+      {
+        "iconName": "AlertCircle",
+        "resolvedFrom": "AlertCircle",
+        "file": "assets/icons/lucide/alert-circle.svg"
+      },
+      {
+        "iconName": "AlertTriangle",
+        "resolvedFrom": "AlertTriangle",
+        "file": "assets/icons/lucide/alert-triangle.svg"
+      },
+      {
+        "iconName": "ArrowDownRight",
+        "resolvedFrom": "ArrowDownRight",
+        "file": "assets/icons/lucide/arrow-down-right.svg"
+      },
+      {
+        "iconName": "ArrowLeft",
+        "resolvedFrom": "ArrowLeft",
+        "file": "assets/icons/lucide/arrow-left.svg"
+      },
+      {
+        "iconName": "ArrowRight",
+        "resolvedFrom": "ArrowRight",
+        "file": "assets/icons/lucide/arrow-right.svg"
+      },
+      {
+        "iconName": "ArrowUpRight",
+        "resolvedFrom": "ArrowUpRight",
+        "file": "assets/icons/lucide/arrow-up-right.svg"
+      },
+      {
+        "iconName": "Award",
+        "resolvedFrom": "Award",
+        "file": "assets/icons/lucide/award.svg"
+      },
+      {
+        "iconName": "BarChart3",
+        "resolvedFrom": "BarChart3",
+        "file": "assets/icons/lucide/bar-chart-3.svg"
+      },
+      {
+        "iconName": "Bell",
+        "resolvedFrom": "Bell",
+        "file": "assets/icons/lucide/bell.svg"
+      },
+      {
+        "iconName": "BookOpen",
+        "resolvedFrom": "BookOpen",
+        "file": "assets/icons/lucide/book-open.svg"
+      },
+      {
+        "iconName": "Brain",
+        "resolvedFrom": "Brain",
+        "file": "assets/icons/lucide/brain.svg"
+      },
+      {
+        "iconName": "Building2",
+        "resolvedFrom": "Building2",
+        "file": "assets/icons/lucide/building-2.svg"
+      },
+      {
+        "iconName": "Calendar",
+        "resolvedFrom": "Calendar",
+        "file": "assets/icons/lucide/calendar.svg"
+      },
+      {
+        "iconName": "CalendarDays",
+        "resolvedFrom": "CalendarDays",
+        "file": "assets/icons/lucide/calendar-days.svg"
+      },
+      {
+        "iconName": "Check",
+        "resolvedFrom": "Check",
+        "file": "assets/icons/lucide/check.svg"
+      },
+      {
+        "iconName": "CheckCircle2",
+        "resolvedFrom": "CheckCircle2",
+        "file": "assets/icons/lucide/check-circle-2.svg"
+      },
+      {
+        "iconName": "CheckIcon",
+        "resolvedFrom": "Check",
+        "file": "assets/icons/lucide/check.svg"
+      },
+      {
+        "iconName": "ChevronDown",
+        "resolvedFrom": "ChevronDown",
+        "file": "assets/icons/lucide/chevron-down.svg"
+      },
+      {
+        "iconName": "ChevronDownIcon",
+        "resolvedFrom": "ChevronDown",
+        "file": "assets/icons/lucide/chevron-down.svg"
+      },
+      {
+        "iconName": "ChevronLeft",
+        "resolvedFrom": "ChevronLeft",
+        "file": "assets/icons/lucide/chevron-left.svg"
+      },
+      {
+        "iconName": "ChevronLeftIcon",
+        "resolvedFrom": "ChevronLeft",
+        "file": "assets/icons/lucide/chevron-left.svg"
+      },
+      {
+        "iconName": "ChevronRight",
+        "resolvedFrom": "ChevronRight",
+        "file": "assets/icons/lucide/chevron-right.svg"
+      },
+      {
+        "iconName": "ChevronRightIcon",
+        "resolvedFrom": "ChevronRight",
+        "file": "assets/icons/lucide/chevron-right.svg"
+      },
+      {
+        "iconName": "ChevronUp",
+        "resolvedFrom": "ChevronUp",
+        "file": "assets/icons/lucide/chevron-up.svg"
+      },
+      {
+        "iconName": "ChevronUpIcon",
+        "resolvedFrom": "ChevronUp",
+        "file": "assets/icons/lucide/chevron-up.svg"
+      },
+      {
+        "iconName": "CircleIcon",
+        "resolvedFrom": "Circle",
+        "file": "assets/icons/lucide/circle.svg"
+      },
+      {
+        "iconName": "ClipboardCheck",
+        "resolvedFrom": "ClipboardCheck",
+        "file": "assets/icons/lucide/clipboard-check.svg"
+      },
+      {
+        "iconName": "ClipboardList",
+        "resolvedFrom": "ClipboardList",
+        "file": "assets/icons/lucide/clipboard-list.svg"
+      },
+      {
+        "iconName": "Clock",
+        "resolvedFrom": "Clock",
+        "file": "assets/icons/lucide/clock.svg"
+      },
+      {
+        "iconName": "CloudSun",
+        "resolvedFrom": "CloudSun",
+        "file": "assets/icons/lucide/cloud-sun.svg"
+      },
+      {
+        "iconName": "Code2",
+        "resolvedFrom": "Code2",
+        "file": "assets/icons/lucide/code-2.svg"
+      },
+      {
+        "iconName": "Copy",
+        "resolvedFrom": "Copy",
+        "file": "assets/icons/lucide/copy.svg"
+      },
+      {
+        "iconName": "Cpu",
+        "resolvedFrom": "Cpu",
+        "file": "assets/icons/lucide/cpu.svg"
+      },
+      {
+        "iconName": "CreditCard",
+        "resolvedFrom": "CreditCard",
+        "file": "assets/icons/lucide/credit-card.svg"
+      },
+      {
+        "iconName": "Database",
+        "resolvedFrom": "Database",
+        "file": "assets/icons/lucide/database.svg"
+      },
+      {
+        "iconName": "Download",
+        "resolvedFrom": "Download",
+        "file": "assets/icons/lucide/download.svg"
+      },
+      {
+        "iconName": "Dumbbell",
+        "resolvedFrom": "Dumbbell",
+        "file": "assets/icons/lucide/dumbbell.svg"
+      },
+      {
+        "iconName": "ExternalLink",
+        "resolvedFrom": "ExternalLink",
+        "file": "assets/icons/lucide/external-link.svg"
+      },
+      {
+        "iconName": "Eye",
+        "resolvedFrom": "Eye",
+        "file": "assets/icons/lucide/eye.svg"
+      },
+      {
+        "iconName": "EyeOff",
+        "resolvedFrom": "EyeOff",
+        "file": "assets/icons/lucide/eye-off.svg"
+      },
+      {
+        "iconName": "FileText",
+        "resolvedFrom": "FileText",
+        "file": "assets/icons/lucide/file-text.svg"
+      },
+      {
+        "iconName": "Filter",
+        "resolvedFrom": "Filter",
+        "file": "assets/icons/lucide/filter.svg"
+      },
+      {
+        "iconName": "Footprints",
+        "resolvedFrom": "Footprints",
+        "file": "assets/icons/lucide/footprints.svg"
+      },
+      {
+        "iconName": "Gamepad2",
+        "resolvedFrom": "Gamepad2",
+        "file": "assets/icons/lucide/gamepad-2.svg"
+      },
+      {
+        "iconName": "GitBranch",
+        "resolvedFrom": "GitBranch",
+        "file": "assets/icons/lucide/git-branch.svg"
+      },
+      {
+        "iconName": "GripVerticalIcon",
+        "resolvedFrom": "GripVertical",
+        "file": "assets/icons/lucide/grip-vertical.svg"
+      },
+      {
+        "iconName": "Heart",
+        "resolvedFrom": "Heart",
+        "file": "assets/icons/lucide/heart.svg"
+      },
+      {
+        "iconName": "HelpCircle",
+        "resolvedFrom": "HelpCircle",
+        "file": "assets/icons/lucide/help-circle.svg"
+      },
+      {
+        "iconName": "Home",
+        "resolvedFrom": "Home",
+        "file": "assets/icons/lucide/home.svg"
+      },
+      {
+        "iconName": "Info",
+        "resolvedFrom": "Info",
+        "file": "assets/icons/lucide/info.svg"
+      },
+      {
+        "iconName": "Keyboard",
+        "resolvedFrom": "Keyboard",
+        "file": "assets/icons/lucide/keyboard.svg"
+      },
+      {
+        "iconName": "Layers",
+        "resolvedFrom": "Layers",
+        "file": "assets/icons/lucide/layers.svg"
+      },
+      {
+        "iconName": "Leaf",
+        "resolvedFrom": "Leaf",
+        "file": "assets/icons/lucide/leaf.svg"
+      },
+      {
+        "iconName": "Lightbulb",
+        "resolvedFrom": "Lightbulb",
+        "file": "assets/icons/lucide/lightbulb.svg"
+      },
+      {
+        "iconName": "Loader2",
+        "resolvedFrom": "Loader2",
+        "file": "assets/icons/lucide/loader-2.svg"
+      },
+      {
+        "iconName": "Lock",
+        "resolvedFrom": "Lock",
+        "file": "assets/icons/lucide/lock.svg"
+      },
+      {
+        "iconName": "MapPin",
+        "resolvedFrom": "MapPin",
+        "file": "assets/icons/lucide/map-pin.svg"
+      },
+      {
+        "iconName": "MessageCircle",
+        "resolvedFrom": "MessageCircle",
+        "file": "assets/icons/lucide/message-circle.svg"
+      },
+      {
+        "iconName": "MessageSquare",
+        "resolvedFrom": "MessageSquare",
+        "file": "assets/icons/lucide/message-square.svg"
+      },
+      {
+        "iconName": "Minus",
+        "resolvedFrom": "Minus",
+        "file": "assets/icons/lucide/minus.svg"
+      },
+      {
+        "iconName": "MinusIcon",
+        "resolvedFrom": "Minus",
+        "file": "assets/icons/lucide/minus.svg"
+      },
+      {
+        "iconName": "Monitor",
+        "resolvedFrom": "Monitor",
+        "file": "assets/icons/lucide/monitor.svg"
+      },
+      {
+        "iconName": "Moon",
+        "resolvedFrom": "Moon",
+        "file": "assets/icons/lucide/moon.svg"
+      },
+      {
+        "iconName": "MoonStar",
+        "resolvedFrom": "MoonStar",
+        "file": "assets/icons/lucide/moon-star.svg"
+      },
+      {
+        "iconName": "MoreHorizontal",
+        "resolvedFrom": "MoreHorizontal",
+        "file": "assets/icons/lucide/more-horizontal.svg"
+      },
+      {
+        "iconName": "MoreHorizontalIcon",
+        "resolvedFrom": "MoreHorizontal",
+        "file": "assets/icons/lucide/more-horizontal.svg"
+      },
+      {
+        "iconName": "PanelLeftIcon",
+        "resolvedFrom": "PanelLeft",
+        "file": "assets/icons/lucide/panel-left.svg"
+      },
+      {
+        "iconName": "Pause",
+        "resolvedFrom": "Pause",
+        "file": "assets/icons/lucide/pause.svg"
+      },
+      {
+        "iconName": "Pencil",
+        "resolvedFrom": "Pencil",
+        "file": "assets/icons/lucide/pencil.svg"
+      },
+      {
+        "iconName": "Phone",
+        "resolvedFrom": "Phone",
+        "file": "assets/icons/lucide/phone.svg"
+      },
+      {
+        "iconName": "Pill",
+        "resolvedFrom": "Pill",
+        "file": "assets/icons/lucide/pill.svg"
+      },
+      {
+        "iconName": "Play",
+        "resolvedFrom": "Play",
+        "file": "assets/icons/lucide/play.svg"
+      },
+      {
+        "iconName": "Plus",
+        "resolvedFrom": "Plus",
+        "file": "assets/icons/lucide/plus.svg"
+      },
+      {
+        "iconName": "Puzzle",
+        "resolvedFrom": "Puzzle",
+        "file": "assets/icons/lucide/puzzle.svg"
+      },
+      {
+        "iconName": "QrCode",
+        "resolvedFrom": "QrCode",
+        "file": "assets/icons/lucide/qr-code.svg"
+      },
+      {
+        "iconName": "RefreshCw",
+        "resolvedFrom": "RefreshCw",
+        "file": "assets/icons/lucide/refresh-cw.svg"
+      },
+      {
+        "iconName": "Search",
+        "resolvedFrom": "Search",
+        "file": "assets/icons/lucide/search.svg"
+      },
+      {
+        "iconName": "SearchIcon",
+        "resolvedFrom": "Search",
+        "file": "assets/icons/lucide/search.svg"
+      },
+      {
+        "iconName": "Settings",
+        "resolvedFrom": "Settings",
+        "file": "assets/icons/lucide/settings.svg"
+      },
+      {
+        "iconName": "Settings2",
+        "resolvedFrom": "Settings2",
+        "file": "assets/icons/lucide/settings-2.svg"
+      },
+      {
+        "iconName": "Share2",
+        "resolvedFrom": "Share2",
+        "file": "assets/icons/lucide/share-2.svg"
+      },
+      {
+        "iconName": "Shield",
+        "resolvedFrom": "Shield",
+        "file": "assets/icons/lucide/shield.svg"
+      },
+      {
+        "iconName": "ShieldOff",
+        "resolvedFrom": "ShieldOff",
+        "file": "assets/icons/lucide/shield-off.svg"
+      },
+      {
+        "iconName": "ShoppingCart",
+        "resolvedFrom": "ShoppingCart",
+        "file": "assets/icons/lucide/shopping-cart.svg"
+      },
+      {
+        "iconName": "Sparkles",
+        "resolvedFrom": "Sparkles",
+        "file": "assets/icons/lucide/sparkles.svg"
+      },
+      {
+        "iconName": "Square",
+        "resolvedFrom": "Square",
+        "file": "assets/icons/lucide/square.svg"
+      },
+      {
+        "iconName": "Star",
+        "resolvedFrom": "Star",
+        "file": "assets/icons/lucide/star.svg"
+      },
+      {
+        "iconName": "Stethoscope",
+        "resolvedFrom": "Stethoscope",
+        "file": "assets/icons/lucide/stethoscope.svg"
+      },
+      {
+        "iconName": "Sun",
+        "resolvedFrom": "Sun",
+        "file": "assets/icons/lucide/sun.svg"
+      },
+      {
+        "iconName": "Tag",
+        "resolvedFrom": "Tag",
+        "file": "assets/icons/lucide/tag.svg"
+      },
+      {
+        "iconName": "Target",
+        "resolvedFrom": "Target",
+        "file": "assets/icons/lucide/target.svg"
+      },
+      {
+        "iconName": "TreePine",
+        "resolvedFrom": "TreePine",
+        "file": "assets/icons/lucide/tree-pine.svg"
+      },
+      {
+        "iconName": "TrendingDown",
+        "resolvedFrom": "TrendingDown",
+        "file": "assets/icons/lucide/trending-down.svg"
+      },
+      {
+        "iconName": "TrendingUp",
+        "resolvedFrom": "TrendingUp",
+        "file": "assets/icons/lucide/trending-up.svg"
+      },
+      {
+        "iconName": "User",
+        "resolvedFrom": "User",
+        "file": "assets/icons/lucide/user.svg"
+      },
+      {
+        "iconName": "Users",
+        "resolvedFrom": "Users",
+        "file": "assets/icons/lucide/users.svg"
+      },
+      {
+        "iconName": "Utensils",
+        "resolvedFrom": "Utensils",
+        "file": "assets/icons/lucide/utensils.svg"
+      },
+      {
+        "iconName": "VideoOff",
+        "resolvedFrom": "VideoOff",
+        "file": "assets/icons/lucide/video-off.svg"
+      },
+      {
+        "iconName": "Watch",
+        "resolvedFrom": "Watch",
+        "file": "assets/icons/lucide/watch.svg"
+      },
+      {
+        "iconName": "Wifi",
+        "resolvedFrom": "Wifi",
+        "file": "assets/icons/lucide/wifi.svg"
+      },
+      {
+        "iconName": "WifiOff",
+        "resolvedFrom": "WifiOff",
+        "file": "assets/icons/lucide/wifi-off.svg"
+      },
+      {
+        "iconName": "Wind",
+        "resolvedFrom": "Wind",
+        "file": "assets/icons/lucide/wind.svg"
+      },
+      {
+        "iconName": "X",
+        "resolvedFrom": "X",
+        "file": "assets/icons/lucide/x.svg"
+      },
+      {
+        "iconName": "XIcon",
+        "resolvedFrom": "X",
+        "file": "assets/icons/lucide/x.svg"
+      },
+      {
+        "iconName": "Youtube",
+        "resolvedFrom": "Youtube",
+        "file": "assets/icons/lucide/youtube.svg"
+      },
+      {
+        "iconName": "Zap",
+        "resolvedFrom": "Zap",
+        "file": "assets/icons/lucide/zap.svg"
+      }
+    ],
+    "unresolved": []
+  },
+  "images": [
+    {
+      "file": "assets/images/remote/01-1600738980154-ed57c58234b9.jpg",
+      "source": "https://images.unsplash.com/photo-1600738980154-ed57c58234b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtZWRpdGF0aW9uJTIwcGVhY2VmdWwlMjBuYXR1cmUlMjBzdW5saWdodHxlbnwxfHx8fDE3NzIyNTQ3ODF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+    },
+    {
+      "file": "assets/images/remote/02-1663330269065-6cf931a08e1a.jpg",
+      "source": "https://images.unsplash.com/photo-1663330269065-6cf931a08e1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoZWFsdGh5JTIwd2FybSUyMGJyZWFrZmFzdCUyMHdvb2RlbiUyMHRhYmxlfGVufDF8fHx8MTc3MjI1NDc4MXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+    },
+    {
+      "file": "assets/images/remote/03-1758798469179-dea5d63257ba.jpg",
+      "source": "https://images.unsplash.com/photo-1758798469179-dea5d63257ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx5b2RhJTIwc3RyZXRjaGluZyUyMHNlbmlvciUyMG91dGRvb3IlMjBtb3JuaW5nfGVufDF8fHx8MTc3MjI1NjI0MXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+    },
+    {
+      "file": "assets/images/remote/04-1759485186252-335429d617f6.jpg",
+      "source": "https://images.unsplash.com/photo-1759485186252-335429d617f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb21tdW5pdHklMjBnYXRoZXJpbmclMjBvdXRkb29yJTIwd2FybXxlbnwxfHx8fDE3NzIyNTQ3ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+    },
+    {
+      "file": "assets/images/remote/05-1762539683985-de22c1e2358f.jpg",
+      "source": "https://images.unsplash.com/photo-1762539683985-de22c1e2358f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmb3Jlc3QlMjBwYXRoJTIwbW9ybmluZyUyMHdhbGslMjBuYXR1cmV8ZW58MXx8fHwxNzcyMjU0NzgxfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+    },
+    {
+      "file": "assets/images/remote/06-1762575537664-0f2c7e0c7f48.jpg",
+      "source": "https://images.unsplash.com/photo-1762575537664-0f2c7e0c7f48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb3VudGFpbiUyMGNhYmluJTIwcmV0cmVhdCUyMHBlYWNlZnVsfGVufDF8fHx8MTc3MjI1NjI0Mnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+    },
+    {
+      "file": "assets/images/remote/07-1766547487857-7fea63c615c6.jpg",
+      "source": "https://images.unsplash.com/photo-1766547487857-7fea63c615c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsYWtlJTIwdHJhaWwlMjBzY2VuaWMlMjB3YWxraW5nfGVufDF8fHx8MTc3MjI1NDc4Mnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+    }
+  ],
+  "imageFailures": [
+    {
+      "source": "https://images.unsplash.com/photo-1766757084313-8d0e199482ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxrb3JlYW4lMjBjb3VudHJ5c2lkZSUyMHZpbGxhZ2UlMjBoZWFsaW5nJTIwcmV0cmVhdHxlbnwxfHx8fDE3NzIyNTYyNDF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+      "reason": "Download failed: https://images.unsplash.com/photo-1766757084313-8d0e199482ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxrb3JlYW4lMjBjb3VudHJ5c2lkZSUyMHZpbGxhZ2UlMjBoZWFsaW5nJTIwcmV0cmVhdHxlbnwxfHx8fDE3NzIyNTYyNDF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral (404)"
+    }
+  ],
+  "fallback": "assets/images/fallback/image-error.svg"
+}

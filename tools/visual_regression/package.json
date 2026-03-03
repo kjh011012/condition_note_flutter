@@ -1,0 +1,23 @@
+{
+  "name": "condition-note-visual-regression",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "capture:react": "ts-node src/capture_react.ts",
+    "capture:flutter": "ts-node src/capture_flutter.ts",
+    "compare": "ts-node src/compare.ts",
+    "compare:routes": "ts-node src/route_compare.ts"
+  },
+  "dependencies": {
+    "pixelmatch": "^6.0.0",
+    "playwright": "^1.53.0",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/pixelmatch": "^5.2.6",
+    "@types/pngjs": "^6.0.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
